@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="">
+        <input type ="text" id="nm" placeholder="Enter your name">
+        <input type="password" id="pd" placeholder="Enter your password">
+        <input type="submit" name="" id="">
+    </form>
+</html>
+<script>
+    document.querySelector("form").addEventListener("submit",getData);
+
+    function  getData(event){
+        event.preventDefault();
+        let name = document.querySelector("#nm").value;
+        let password = document.querySelector("#pd").value;
+
+        console.log(name ,password);
+    }
+
+</script>
+
+<!----1. wraap all input tag inside  form tag
+2. use input:type=submit for creating button 
+3. select form add and attach event 
+4. use submit event incase of form
+5. use e.preventDefault()
+-->

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promise</title>
+</head>
+<body>
+   
+   <!--- <p> A promise is an abject that may produce a single value some time in future : either a resolved value,or a reason that it's not resolved.</p>
+    <p>Promises can have three states:</p>
+        <ul>
+            <li>fulfiled</li>resolved
+            <li>rejected</li>
+            <li>pending</li> undefined
+        </ul>-->
+    
+        <h1> Welcome to the world of Promise</h1>
+</body>
+</html>
+<script>
+    // step -1 : Creating a promise
+    const promise  = new Promise((resolve, reject) => {
+        return reject("hello world");
+    });
+
+    console.log(promise, typeof promise);
+
+    // step -2 :  Read values from promises
+
+    promise
+         .then((res) => console.log(res))
+        .catch((rej) => console.log(rej))
+
+    // API : Application programming interface: ye ek simpple URL hota hai
+    
+
+</script>

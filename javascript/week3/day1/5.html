@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+</html>
+<script>
+    const box = document.createElement("div");
+    box.setAttribute("id", "para");
+
+    const image = document.createElement("img");
+    image.setAttribute("src", "https://www.gardendesign.com/pictures/images/675x529Max/site_3/helianthus-yellow-flower-pixabay_11863.jpg");
+
+    console.log(box);
+    console.log(image);
+
+    box.append(image);
+    document.querySelector("body").append(box);
+</script>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width, initial-scale=1.0">
+    <title>Get values from HTML Element</title>
+</head>
+<body>
+    <div id="head">Hello World</div>
+</body>
+</html>
+<script>
+    //step -1 Selectr/ Catch the element
+
+    const heading = document.getElementById("head");
+    console.log(heading);
+
+    //step -2 Read/Get values from HTML Element
+
+    const data = heading.innerText;
+    console.log(data);
+
+    //step -3 Write/update value
+
+    heading.innerText = "Welcome"
+</script>
